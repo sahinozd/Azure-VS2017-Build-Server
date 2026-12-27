@@ -1,5 +1,7 @@
 # Azure-VS2017-Build-Server
 
+[![Ko-fi](https://img.shields.io/badge/Support%20me%20on-Ko--fi-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/sahinozd)
+
 This ARM template enables you to quickly create and roll out a build server with VS 2017 and additional installs needed for the build server.
 
 What the scripts does:
@@ -101,3 +103,7 @@ CONFIGURE THE LOCAL RDP CLIENT
 3.	Set the checkbox to Use these RD Gateway server settings: and fill in the DNS name of the remote RDgateway server in the Server name textbox. Uncheck the box of Bypass RD Gateway server for local addresses
 Check the box Use the RD Gateway credentials for the remote computer and click on OK.
 4.	Go back to the general tab and fill in the Computer name of the computer you want to connect to. Type in the local administrator username. Click on Save as… to save this configuration as a RDP file. Click on connect to start the RDP session of the remote server.
+
+## ☕ Support
+
+If you find this project useful, consider [buying me a coffee](https://ko-fi.com/sahinozd). It helps keep the project maintained.
