@@ -1,6 +1,6 @@
 # Azure-VS2017-Build-Server
 
-[![Ko-fi](https://img.shields.io/badge/Support%20me%20on-Ko--fi-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/sahinozd)
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/sahinozd)
 
 This ARM template enables you to quickly create and roll out a build server with VS 2017 and additional installs needed for the build server.
 
